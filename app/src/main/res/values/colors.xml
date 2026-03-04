@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Brand Colors -->
+    <color name="primary">#2A9D8F</color> <!-- Main Teal/Green -->
+    <color name="primary_variant">#264653</color> <!-- Darker Teal for Status Bar -->
+    <color name="primary_dark">#264653</color>
+    <color name="secondary">#E9C46A</color> <!-- Accent Yellow/Gold (Optional) -->
+    <color name="secondary_variant">#F4A261</color> <!-- Accent Orange (Optional) -->
+    <color name="teal_700">#00796B</color>
+
+    <!-- Basic Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_alpha_70">#B3FFFFFF</color>
+
+    <!-- Grey Scale -->
+    <color name="grey_light">#F0F0F0</color>
+    <color name="grey_medium">#BDBDBD</color>
+    <color name="grey_dark">#757575</color>
+    <color name="grey_border">#E0E0E0</color>
+
+    <!-- Functional Colors -->
+
+    <color name="green_success">#388E3C</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#263238</color>
+    <color name="text_secondary">#546E7A</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Background Colors -->
+    <color name="background">#F7F7F7</color>
+    <color name="background_light">#F7F7F7</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="divider_color">#E0E0E0</color>
+
+    <!-- Transaction Colors -->
+    <color name="income_green">#2A9D8F</color>
+    <color name="expense_red">#E76F51</color>
+
+    <!-- Status Colors -->
+    <color name="status_new_background">#E57373</color>
+    <color name="status_read_background">#81C784</color>
+    <color name="green_income">#36F44F</color>
+
+
+    <!-- Mono Theme Colors -->
+    <color name="teal_primary">#25A990</color>
+    <color name="teal_dark">#1E8A75</color>
+    <color name="teal_light">#EAF6F4</color>
+
+    <color name="text_dark">#212121</color>
+    <color name="text_light">#757575</color>
+
+
+    <!-- Transaction Colors -->
+    <color name="green">#4CAF50</color>
+    <color name="red">#F44336</color>
+    <color name="primary_light">#4D25A990</color>
+    <color name="primary_text">#212121</color>
+    <color name="gray_light">#DDDDDD</color>
+
+    <color name="red_error">#E53935</color>
+
+
+
+
+    <color name="ripple_light">#1A000000</color> <!-- hiệu ứng chạm -->
+
+
+
+
+</resources>
+

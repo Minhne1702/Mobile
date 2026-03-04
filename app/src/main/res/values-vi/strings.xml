@@ -1,0 +1,292 @@
+<resources>
+    <string name="app_name">Mono</string>
+
+    <!-- General -->
+    <string name="email">Email</string>
+    <string name="password">Mật khẩu</string>
+    <string name="full_name">Họ và tên</string>
+    <string name="save">Lưu</string>
+    <string name="cancel">Hủy</string>
+    <string name="delete">Xóa</string>
+    <string name="edit">Chỉnh sửa</string>
+    <string name="update">Cập nhật</string>
+    <string name="field_cannot_be_empty">Không được để trống trường này</string>
+    <string name="active">Hoạt động</string>
+    <string name="settings">Cài đặt</string>
+    <string name="transactions">Giao dịch</string>
+    <string name="transaction_icon">Biểu tượng giao dịch</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Chi tiêu thông minh\nTiết kiệm nhiều hơn</string>
+    <string name="onboarding_subtitle">Kiểm soát tài chính của bạn mọi lúc, mọi nơi.</string>
+    <string name="get_started">Bắt đầu</string>
+    <string name="already_have_account">Đã có tài khoản? <font color="#2A9D8F"><b>Đăng nhập</b></font></string>
+
+    <!-- Auth -->
+    <string name="login">Đăng nhập</string>
+    <string name="register">Đăng ký</string>
+    <string name="login_failed">Đăng nhập thất bại. Vui lòng kiểm tra lại thông tin.</string>
+    <string name="dont_have_account">Chưa có tài khoản?</string>
+    <string name="dont_have_account_register">Chưa có tài khoản? <font color="#2A9D8F"><b>Đăng ký</b></font></string>
+    <string name="already_have_account_login">Đã có tài khoản? <font color="#2A9D8F"><b>Đăng nhập</b></font></string>
+    <string name="forgot_password">Quên mật khẩu?</string>
+
+    <!-- Bottom Navigation -->
+    <string name="title_home">Trang chủ</string>
+    <string name="title_statistics">Thống kê</string>
+    <string name="title_wallet">Ví</string>
+    <string name="title_profile">Hồ sơ</string>
+
+    <!-- Home Screen -->
+    <string name="good_afternoon">Chào buổi chiều,</string>
+    <string name="total_balance">Tổng số dư</string>
+    <string name="income">Thu nhập</string>
+    <string name="expenses">Chi tiêu</string>
+    <string name="transactions_history">Lịch sử giao dịch</string>
+    <string name="see_all">Xem tất cả</string>
+
+    <!-- Add/Edit Transaction -->
+    <string name="add_transaction">Thêm giao dịch</string>
+    <string name="add_expense">Thêm chi tiêu</string>
+    <string name="edit_transaction">Chỉnh sửa giao dịch</string>
+    <string name="save_transaction">Lưu giao dịch</string>
+    <string name="update_transaction">Cập nhật giao dịch</string>
+    <string name="transaction_saved">Đã lưu giao dịch thành công</string>
+    <string name="transaction_updated">Đã cập nhật giao dịch thành công</string>
+    <string name="transaction_deleted">Đã xóa giao dịch thành công</string>
+    <string name="income_type">Thu nhập</string>
+    <string name="expense_type">Chi tiêu</string>
+    <string name="category">Danh mục</string>
+    <string name="category_name">Tên danh mục</string>
+    <string name="amount">Số tiền</string>
+    <string name="initial_amount">₫0.00</string>
+    <string name="date">Ngày</string>
+    <string name="select_date">Chọn ngày</string>
+    <string name="add_a_note">Thêm ghi chú (tùy chọn)</string>
+    <string name="error_user_not_logged_in">Lỗi: Người dùng chưa đăng nhập.</string>
+    <string name="delete_category_confirmation">Bạn có chắc muốn xóa danh mục "%1$s"? Hành động này không thể hoàn tác.</string>
+
+    <string name="transaction_details">Chi tiết giao dịch</string>
+    <string name="status">Trạng thái</string>
+    <string name="time">Thời gian</string>
+    <string name="download_receipt">Tải biên lai</string>
+    <string name="delete_transaction">Xóa giao dịch</string>
+    <string name="delete_confirmation_message">Bạn có chắc muốn xóa giao dịch này?</string>
+
+    <string name="statistics">Thống kê</string>
+    <string name="day">Ngày</string>
+    <string name="week">Tuần</string>
+    <string name="month">Tháng</string>
+    <string name="year">Năm</string>
+    <string name="top_spending">Khoản chi lớn nhất</string>
+    <string name="export_report">Xuất báo cáo</string>
+    <string name="chart_placeholder">Biểu đồ sẽ hiển thị tại đây</string>
+
+    <string name="wallet">Ví</string>
+    <string name="upcoming_bills">Hóa đơn sắp đến hạn</string>
+
+    <string name="profile">Hồ sơ</string>
+    <string name="setting">Cài đặt</string>
+    <string name="account_info">Thông tin tài khoản</string>
+    <string name="personal_profile">Hồ sơ cá nhân</string>
+    <string name="message_center">Trung tâm tin nhắn</string>
+    <string name="login_and_security">Đăng nhập và bảo mật</string>
+    <string name="data_and_privacy">Dữ liệu và quyền riêng tư</string>
+    <string name="logout">Đăng xuất</string>
+    <string name="manage_my_categories">Quản lý danh mục của tôi</string>
+    <string name="send_feedback">Gửi phản hồi</string>
+
+    <string name="manage_categories">Quản lý danh mục</string>
+    <string name="add_new_category">Thêm danh mục mới</string>
+    <string name="edit_category">Chỉnh sửa danh mục</string>
+    <string name="delete_category">Xóa danh mục</string>
+    <string name="enter_category_name">Nhập tên danh mục</string>
+
+    <string name="feedback_title">Tiêu đề</string>
+    <string name="feedback_message">Nội dung</string>
+    <string name="enter_title_hint">Nhập tiêu đề</string>
+    <string name="describe_your_issue_hint">Mô tả vấn đề hoặc góp ý của bạn</string>
+    <string name="submit_feedback">Gửi phản hồi</string>
+    <string name="feedback_sent">Gửi phản hồi thành công!</string>
+    <string name="from_user">Từ: %1$s</string>
+    <string name="received_on">Nhận lúc: %1$s</string>
+
+    <string name="admin_login">Đăng nhập quản trị</string>
+    <string name="admin_login_subtitle">Nhập thông tin quản trị để tiếp tục</string>
+    <string name="admin_dashboard">Bảng điều khiển quản trị</string>
+    <string name="total_users">Tổng số người dùng</string>
+    <string name="active_users">Người dùng đang hoạt động</string>
+    <string name="management">QUẢN LÝ</string>
+    <string name="manage_users">Quản lý người dùng</string>
+    <string name="manage_default_categories">Quản lý danh mục mặc định</string>
+    <string name="view_user_feedback">Xem phản hồi người dùng</string>
+    <string name="send_notification">Gửi thông báo</string>
+    <string name="notification_title">Tiêu đề thông báo</string>
+    <string name="notification_message">Nội dung thông báo</string>
+    <string name="search_user_by_name_or_email">Tìm kiếm theo tên hoặc email...</string>
+    <string name="send_to_all_users">Gửi đến tất cả người dùng</string>
+    <string name="user_feedback">Phản hồi người dùng</string>
+
+    <string name="login_title">Chào mừng trở lại!</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Mật khẩu</string>
+
+    <string name="register_title">Tạo tài khoản</string>
+    <string name="full_name_hint">Họ và tên</string>
+    <string name="confirm_password_hint">Xác nhận mật khẩu</string>
+
+    <string name="type">Loại</string>
+    <string name="expense">Chi tiêu</string>
+    <string name="note">Ghi chú</string>
+
+    <string name="delete_transaction_confirmation">Bạn có chắc muốn xóa giao dịch này?</string>
+    <string name="yes">Có</string>
+    <string name="no">Không</string>
+    <string name="details">Chi tiết</string>
+
+    <string name="permission_denied">Từ chối quyền truy cập</string>
+    <string name="report_generated">Đã tạo báo cáo thành công tại %1$s</string>
+    <string name="report_generation_failed">Tạo báo cáo thất bại</string>
+
+    <string name="admin_login_title">Truy cập quản trị</string>
+    <string name="new_users_weekly">Người dùng mới (7 ngày)</string>
+    <string name="delete_category_confirm">Bạn có chắc muốn xóa danh mục này?</string>
+    <string name="greeting">Chào buổi chiều, %s</string>
+    <string name="passwords_do_not_match">Mật khẩu không khớp</string>
+    <string name="registration_success">Đăng ký thành công!</string>
+    <string name="registration_failed">Đăng ký thất bại. Vui lòng thử lại.</string>
+    <string name="confirm_password">Xác nhận mật khẩu</string>
+    <string name="notifications">Thông báo</string>
+    <string name="logout_confirmation">Bạn có chắc muốn đăng xuất không?</string>
+    <string name="filter_day">Ngày</string>
+    <string name="filter_week">Tuần</string>
+    <string name="filter_month">Tháng</string>
+    <string name="filter_year">Năm</string>
+    <string name="filter_all">Tất cả</string>
+
+    <string name="spend_smarter_save_more">Chi tiêu thông minh\nTiết kiệm nhiều hơn</string>
+
+    <string name="forgot_password_instruction">Nhập địa chỉ email của bạn, chúng tôi sẽ gửi liên kết đặt lại mật khẩu.</string>
+    <string name="send_reset_link">Gửi liên kết đặt lại</string>
+    <string name="back_to_login">Quay lại đăng nhập</string>
+    <string name="reset_link_sent_message">Nếu có tài khoản khớp với email này, liên kết đặt lại mật khẩu đã được gửi.</string>
+
+    <string name="add_category">Thêm danh mục</string>
+    <string name="view_feedback">Xem phản hồi</string>
+    <string name="send">Gửi</string>
+    <string name="add">Thêm</string>
+    <string name="search">Tìm kiếm</string>
+    <string name="reply_to_feedback">Phản hồi phản hồi</string>
+    <string name="original_message">Tin nhắn gốc</string>
+    <string name="your_reply">Phản hồi của bạn</string>
+    <string name="send_reply">Gửi phản hồi</string>
+    <string name="reply_cannot_be_empty">Phản hồi không được để trống</string>
+    <string name="error_invalid_user_id">Lỗi: ID người dùng không hợp lệ</string>
+    <string name="reply_sent_successfully">Đã gửi phản hồi thành công</string>
+    <string name="from">Từ</string>
+    <string name="to">Đến</string>
+
+    <string name="submit">Gửi</string>
+    <string name="uncategorized">Chưa phân loại</string>
+
+    <string name="fields_cannot_be_empty">Không được để trống các trường</string>
+    <string name="invalid_credentials">Email hoặc mật khẩu không hợp lệ</string>
+    <string name="account_locked_message">Bạn đã vi phạm quy tắc ứng dụng. Vui lòng liên hệ quản trị viên để mở khóa.</string>
+    <string name="email_already_exists">Email đã tồn tại</string>
+
+    <string name="forgot_password_title">Quên mật khẩu</string>
+    <string name="zero">0.00</string>
+
+    <string name="edit_profile">Chỉnh sửa hồ sơ</string>
+    <string name="personal_information">Thông tin cá nhân</string>
+    <string name="change_password">Đổi mật khẩu</string>
+    <string name="current_password">Mật khẩu hiện tại</string>
+    <string name="new_password">Mật khẩu mới</string>
+    <string name="save_changes">Lưu thay đổi</string>
+
+    <string name="delete_category_in_use_confirmation">Danh mục này đang được sử dụng. Xóa nó sẽ chuyển các giao dịch liên quan sang “Chưa phân loại”. Tiếp tục?</string>
+
+    <!-- Saving Goals -->
+    <string name="saving_goal">Mục tiêu tiết kiệm</string>
+    <string name="manage_saving_goals">Quản lý mục tiêu tiết kiệm</string>
+    <string name="add_new_saving_goal">Thêm mục tiêu tiết kiệm mới</string>
+    <string name="goal_name">Tên mục tiêu</string>
+    <string name="target_amount">Số tiền mục tiêu</string>
+    <string name="manage_recurring">Quản lý định kỳ</string>
+    <string name="add_new_recurring">Thêm mục định kỳ mới</string>
+    <string name="recurring_name">Tên</string>
+    <string name="frequency">Tần suất</string>
+    <string name="monthly">Hàng tháng</string>
+    <string name="weekly">Hàng tuần</string>
+    <string name="yearly">Hàng năm</string>
+    <string name="next_due_date">Ngày đến hạn tiếp theo</string>
+    <string name="paid">Đã thanh toán</string>
+    <string name="overdue">Quá hạn</string>
+    <string name="due_in_days">Còn %d ngày đến hạn</string>
+    <string name="pay_now">Thanh toán ngay</string>
+    <string name="category_name_cannot_be_empty">Tên danh mục không được để trống</string>
+
+    <string-array name="frequency_options">
+        <item>Hàng tháng</item>
+        <item>Hàng tuần</item>
+        <item>Hàng năm</item>
+    </string-array>
+
+    <string name="edit_recurring">Chỉnh sửa mục định kỳ</string>
+    <string name="delete_recurring_item">Xóa mục định kỳ</string>
+    <string name="delete_recurring_confirmation">Bạn có chắc muốn xóa "%s"?</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_reminders_id">bill_reminders_channel</string>
+    <string name="notification_channel_reminders_name">Nhắc nhở hóa đơn</string>
+    <string name="notification_channel_reminders_desc">Thông báo về các khoản thanh toán sắp đến hạn.</string>
+    <string name="notification_bill_reminder_title">Hóa đơn sắp đến hạn</string>
+    <string name="notification_bill_reminder_content">Hóa đơn %s của bạn sẽ đến hạn trong %d ngày.</string>
+    <string name="notification_bill_reminder_content_today">Hóa đơn %s của bạn đến hạn hôm nay!</string>
+    <string name="search_hint">Tìm kiếm bằng email hoặc tên người dùng</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Cài đặt</string>
+    <string name="settings_category_appearance">Giao diện</string>
+    <string name="settings_theme_title">Chủ đề</string>
+    <string name="settings_theme_key">pref_theme</string>
+    <string name="settings_theme_default_value">system</string>
+    <string name="theme_light">Sáng</string>
+    <string name="theme_dark">Tối</string>
+    <string name="theme_system">Theo hệ thống</string>
+
+    <string name="settings_category_language">Ngôn ngữ</string>
+    <string name="settings_language_title">Ngôn ngữ</string>
+    <string name="settings_language_key">pref_language</string>
+    <string name="settings_language_default_value">vi</string>
+    <string name="language_english">Tiếng Anh</string>
+    <string name="language_vietnamese">Tiếng Việt</string>
+    <string name="general">CHUNG</string>
+
+    <string-array name="theme_entries">
+        <item>@string/theme_light</item>
+        <item>@string/theme_dark</item>
+        <item>@string/theme_system</item>
+    </string-array>
+
+    <string-array name="theme_values">
+        <item>light</item>
+        <item>dark</item>
+        <item>system</item>
+    </string-array>
+
+    <string-array name="language_entries">
+        <item>@string/language_english</item>
+        <item>@string/language_vietnamese</item>
+    </string-array>
+
+    <string-array name="language_values">
+        <item>en</item>
+        <item>vi</item>
+    </string-array>
+
+    <!-- Main App (User) -->
+    <string name="greeting_morning">Chào buổi sáng,</string>
+    <string name="greeting_afternoon">Chào buổi chiều,</string>
+    <string name="greeting_evening">Chào buổi tối,</string>
+</resources>
